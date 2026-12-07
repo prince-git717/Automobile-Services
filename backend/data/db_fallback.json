@@ -1,0 +1,139 @@
+{
+  "users": [
+    {
+      "_id": "19c2b56e14052dd1677921da",
+      "name": "ASC System Manager",
+      "email": "admin@asc.com",
+      "password": "$2a$10$5XhwjfhQe47jLb/wHNzB8eqXkQCNn/R4IA2H.ub2MPT1vInlSQDoK",
+      "role": "admin",
+      "createdAt": "2026-06-08T12:16:20.504Z"
+    },
+    {
+      "_id": "184f8faee3c2965d890d3c1e",
+      "name": "Prince",
+      "email": "jaaprince999@gmail.com",
+      "password": "$2a$10$SwgLWZ4wBUHxqYPZ3iBtpO6Cn6j7PIXUxNbZ6mmdwGFAdFjzZrZcy",
+      "role": "customer",
+      "createdAt": "2026-06-17T11:50:13.206Z"
+    }
+  ],
+  "services": [
+    {
+      "_id": "121d2950182605d0a15456bd",
+      "name": "Synthetic Oil & Filter Change",
+      "description": "Premium synthetic motor oil replacement, new high-performance oil filter, and full multi-point fluid inspections.",
+      "category": "Maintenance",
+      "price": 65,
+      "duration": "30-45 Mins",
+      "createdAt": "2026-06-08T12:16:20.323Z"
+    },
+    {
+      "_id": "3d5447e0ef26ba0033b1421d",
+      "name": "Advanced Engine Diagnostics",
+      "description": "Computerized diagnostic system scanning, sensor checks, dashboard fault light analysis, and written technician report.",
+      "category": "Diagnostics",
+      "price": 110,
+      "duration": "1 Hour",
+      "createdAt": "2026-06-08T12:16:20.332Z"
+    },
+    {
+      "_id": "39be67fd3a8db02a4641ec1d",
+      "name": "Front Brake Pads & Rotors Service",
+      "description": "Ceramic brake pad replacement, brand new premium rotor installation, caliper lubrication, and road testing.",
+      "category": "Repairs",
+      "price": 240,
+      "duration": "1.5-2 Hours",
+      "createdAt": "2026-06-08T12:16:20.335Z"
+    },
+    {
+      "_id": "86d44cf65f3d05112127169c",
+      "name": "Precision Wheel Alignment & Balancing",
+      "description": "Four-wheel mechanical alignment check and high-speed tire balancing to eliminate highway vibrations.",
+      "category": "Maintenance",
+      "price": 85,
+      "duration": "1 Hour",
+      "createdAt": "2026-06-08T12:16:20.337Z"
+    },
+    {
+      "_id": "7d82d424a774ff8ea66fe6bc",
+      "name": "Ultra Premium Detailing & Paint Protection",
+      "description": "Exterior clay-bar paint purification, machine dual-action paint polish, interior deep detailing, and premium polymer sealant.",
+      "category": "Detailing",
+      "price": 380,
+      "duration": "4-5 Hours",
+      "createdAt": "2026-06-08T12:16:20.339Z"
+    },
+    {
+      "_id": "e5e18083f993c38e827117fa",
+      "name": "AC System Recovery & Recharge",
+      "description": "Evacuation of refrigerant, vacuum pressure check for leaks, lubrication recharge, and precise R134a/YF gas top-off.",
+      "category": "Maintenance",
+      "price": 120,
+      "duration": "1 Hour",
+      "createdAt": "2026-06-08T12:16:20.340Z"
+    },
+    {
+      "_id": "23a9d8c76b5d0e123456789a",
+      "name": "Elite Hydrolink Foam Wash & Wax",
+      "description": "Thorough exterior high-pressure foam bath, detailed tire & wheel cleaning, streak-free glass shine, hand blow-dry, and premium gloss wax seal.",
+      "category": "Washing",
+      "price": 55,
+      "duration": "45 Mins",
+      "createdAt": "2026-07-07T11:00:00.000Z"
+    },
+    {
+      "_id": "23a9d8c76b5d0e123456789b",
+      "name": "Apex Periodic General Servicing",
+      "description": "Comprehensive 50-point safety check, motor oil & filter replacement, air/cabin filter inspection, fluid top-offs, spark plug gap test, and full brake scan.",
+      "category": "Maintenance",
+      "price": 180,
+      "duration": "2-3 Hours",
+      "createdAt": "2026-07-07T11:01:00.000Z"
+    },
+    {
+      "_id": "23a9d8c76b5d0e123456789c",
+      "name": "Supreme Complete Detailing & Ceramic Guard",
+      "description": "Professional stage-1 paint correction, clay-bar decontamination, deep interior steam sterilization, and a multi-year ceramic coating application for permanent shine.",
+      "category": "Detailing",
+      "price": 450,
+      "duration": "4-5 Hours",
+      "createdAt": "2026-07-07T11:02:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "554d889ff0f2b34b6d812d19",
+      "status": "Pending",
+      "bookingId": "ASC-923817",
+      "userId": null,
+      "customerName": "Prince raj",
+      "customerEmail": "jaaprince999@gmail.com",
+      "customerPhone": "+917484050448",
+      "vehicle": {
+        "make": "BMW",
+        "model": "45tg",
+        "year": "2024",
+        "licensePlate": "78U8"
+      },
+      "services": [
+        "121d2950182605d0a15456bd"
+      ],
+      "serviceNames": [
+        "Synthetic Oil & Filter Change"
+      ],
+      "bookingDate": "2026-12-08",
+      "bookingTime": "08:00 AM",
+      "totalPrice": 65,
+      "notes": "i am the ghost of the uchiha",
+      "adminNotes": "",
+      "statusHistory": [
+        {
+          "status": "Pending",
+          "timestamp": "2026-12-07T14:05:30.700Z",
+          "note": "Appointment requested online."
+        }
+      ],
+      "createdAt": "2026-12-07T14:05:30.703Z"
+    }
+  ]
+}
